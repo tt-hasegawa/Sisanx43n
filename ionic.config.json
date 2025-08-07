@@ -1,0 +1,7 @@
+{
+  "name": "SisanX43n",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
